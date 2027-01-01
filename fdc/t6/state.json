@@ -1,0 +1,17 @@
+{
+  "track": 6,
+  "track_name": "TRANSMEDIA",
+  "season": 1,
+  "last_day": 14,
+  "last_hour": 14,
+  "last_date": "2027-01-01",
+  "universe": "THE SOVEREIGN GRID",
+  "subtitle": "The Silent Handover",
+  "total_pieces_target": 60,
+  "pieces_done_through_day14": 42,
+  "last_episodes": ["EP040", "EP041", "EP042"],
+  "bible_notion_id": "43c0f221-c729-81da-ad89-e4bb132ffd5f",
+  "master_tracker_sheet": "1qaoi_h710gFZh_CvgBhV2mmUR4fWSokFG6lbryU67Y4",
+  "track6_sheet": "1LE99LEeyLl58tC3Re-ByS2OqNBg6zJJUL4_zkmMq7rg",
+  "repo_pattern": "https://github.com/ashwinsriramoju296/t6-day{day}"
+}
